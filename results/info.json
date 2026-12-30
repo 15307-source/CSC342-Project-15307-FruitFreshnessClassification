@@ -1,0 +1,28 @@
+{
+  "classes": [
+    "freshapples",
+    "freshbanana",
+    "freshoranges",
+    "rottenapples",
+    "rottenbanana",
+    "rottenoranges"
+  ],
+  "size": 128,
+  "best": "improved",
+  "comparison": {
+    "baseline": {
+      "val_loss": 0.3267,
+      "val_accuracy": 0.8913
+    },
+    "improved": {
+      "val_loss": 0.146,
+      "val_accuracy": 0.9422
+    }
+  },
+  "test_accuracy": 0.9388646288209607,
+  "split": {
+    "train": 9495,
+    "val": 2043,
+    "test": 2061
+  }
+}
